@@ -1,0 +1,35 @@
+# QuestaSim / ModelSim
+sim/work/
+*.wlf
+wlf*
+transcript
+vsim.dbg
+modelsim.ini
+*.mpf
+*.cr.mti
+
+# Icarus Verilog
+*.vvp
+*.vcd
+
+# Genus / Innovus run outputs
+*.rpt
+*.log
+*.log[0-9]*
+*.cmd
+*.cmd[0-9]*
+*.enc
+*.enc.dat/
+*.gds
+report/
+results/
+fv/
+
+# Licensed PDK / library files must never be committed
+*.lib
+*.lef
+*.tf
+
+# Editor and backup files
+*.bak
+*~
